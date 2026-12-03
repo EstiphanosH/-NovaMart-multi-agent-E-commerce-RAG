@@ -148,7 +148,7 @@ STANDARD TIER
 - Default tier for all new customers
 - 30-day return window
 - Standard shipping rates apply
-- 1-year warranty on electronics
+- 2-year warranty on electronics
 - Standard customer support response time: 24-48 hours
 
 PREMIUM TIER

@@ -8,9 +8,11 @@ Use the [student starter and setup guide](starter/README.md) alongside the Udaci
 
 Complete the TODOs in `starter/src/agent_orchestrator.py`. Implement Tasks 2–6 and create/sync the three Knowledge Bases before the full deployment. The optional Lambda-backed gateway is not required. The starter includes scaffolding and tests, not completed exercise solutions.
 
-## License
+## Credits and Acknowledgments
 
-[License](../LICENSE.md)
+**Udacity is the provider of the NovaMart starter code and infrastructure.** The starter repository, AWS CloudFormation foundation, AgentCore project configuration, support modules, test scaffolding, and sample data environment were supplied as part of the Udacity School of AI course and capstone exercise.
+
+Udacity - School of AI | Course 3.3 | Capstone Project 3.3 NovaMart
 
 
 # Enterprise Multi-Agent Architecture with Amazon Bedrock AgentCore
@@ -614,4 +616,4 @@ The first deploy bootstraps CDK (`CDKToolkit` stack) - make sure your credential
 
 ## License
 
-[License](../../LICENSE.md)
+[License](LICENSE.md)
